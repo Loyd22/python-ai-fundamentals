@@ -4,7 +4,11 @@
 def main() -> None:
     """Run the initial application."""
 
+
+    print("welcome loyd!")
+
     print("Python AI Fundamentals environment is working.")
+    
 
 
 if __name__ == "__main__":
